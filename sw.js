@@ -1,5 +1,5 @@
 /* Guía Pamplona Arena Games 26 — service worker */
-const CACHE = "pag-v22";
+const CACHE = "pag-v23";
 const ASSETS = [
   "./",
   "./index.html",

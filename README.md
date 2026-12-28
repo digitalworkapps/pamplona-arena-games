@@ -20,4 +20,4 @@ Para añadir un WOD o los horarios, edita `index.html` y **sube la versión del 
 
 ---
 
-Herramienta diseñada por [DigitalWorkApps](https://digitalworkapps.netlify.app)
+Herramienta diseñada por [DigitalWorkApps](https://digitalworkapps.vercel.app)
